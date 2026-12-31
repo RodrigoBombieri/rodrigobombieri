@@ -28,7 +28,6 @@ Programador orientado al ecosistema Microsoft, con foco en C# / .NET (APIs REST,
 
 -- <img width="20" height="20" alt="mobile icon" src="https://img.icons8.com/?size=100&id=12919&format=png&color=000000" /> Proyectos Mobile <br>
 -- 📓 [Cuaderno de Campo](https://github.com/RodrigoBombieri/agronotes) ⭐ — App móvil para el registro de actividades y notas de campo agrícolas.<br>
--- 🌊 [Alerta Rio](https://github.com/RodrigoBombieri/alertario-argentina) ⭐ — App móvil para consultar alturas de los ríos.<br>
 -- 🧭​ [Ruta Smart](https://github.com/RodrigoBombieri/ruta-smart) ⭐ — App móvil para planificar tu viaje.<br><br>
 
 -- <img width="20" height="20" alt="java icon" src="https://github.com/user-attachments/assets/0c350857-18a7-469f-8b29-42caca820809" /> Proyectos Java<br>
@@ -37,6 +36,7 @@ Programador orientado al ecosistema Microsoft, con foco en C# / .NET (APIs REST,
 -- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/astro/astro-original.svg" width="20" height="20" alt="Astro"/> Proyectos Web<br>
 -- 💻 [Landing Page Corporativa](https://github.com/RodrigoBombieri/LandingCorporativa) — Landing page institucional responsive.<br>
 -- 🩺​ [Landing Page Kinesiología](https://kinesiologiabombieri.com.ar/) — Landing page profesional responsive.<br><br>
+-- 🌊 [Alerta Rio](https://github.com/RodrigoBombieri/alertario-argentina) ⭐ — App móvil para consultar alturas de los ríos.<br>
 
 🌱 Actualmente aprendiendo Docker & Cloud<br><br>
 👨‍💻 Todos mis proyectos están disponibles en mi [Portfolio](https://www.bombieridev.com.ar/)<br><br>
