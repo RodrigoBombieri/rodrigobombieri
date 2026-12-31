@@ -35,8 +35,8 @@ Programador orientado al ecosistema Microsoft, con foco en C# / .NET (APIs REST,
 
 -- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/astro/astro-original.svg" width="20" height="20" alt="Astro"/> Proyectos Web<br>
 -- 💻 [Landing Page Corporativa](https://github.com/RodrigoBombieri/LandingCorporativa) — Landing page institucional responsive.<br>
--- 🩺​ [Landing Page Kinesiología](https://kinesiologiabombieri.com.ar/) — Landing page profesional responsive.<br><br>
--- 🌊 [Alerta Rio](https://github.com/RodrigoBombieri/alertario-argentina) ⭐ — App móvil para consultar alturas de los ríos.<br>
+-- 🩺​ [Landing Page Kinesiología](https://kinesiologiabombieri.com.ar/) — Landing page profesional responsive.<br>
+-- 🌊 [Alerta Rio](https://github.com/RodrigoBombieri/alertario-argentina) ⭐ — App móvil para consultar alturas de los ríos.<br><br>
 
 🌱 Actualmente aprendiendo Docker & Cloud<br><br>
 👨‍💻 Todos mis proyectos están disponibles en mi [Portfolio](https://www.bombieridev.com.ar/)<br><br>
